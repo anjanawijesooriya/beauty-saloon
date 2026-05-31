@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 241 239 232; /* neutral-50 */
+    --foreground: 44 44 42;    /* neutral-900 */
+    --card: 255 255 255;
+    --card-foreground: 44 44 42;
+    --border: 211 209 199;     /* neutral-100 */
+    --input: 211 209 199;
+    --primary: 212 83 126;     /* brand-400 */
+    --primary-foreground: 255 255 255;
+    --secondary: 251 234 240;  /* brand-50 */
+    --secondary-foreground: 153 53 86; /* brand-600 */
+    --muted: 241 239 232;
+    --muted-foreground: 136 135 128;   /* neutral-400 */
+    --accent: 251 234 240;
+    --accent-foreground: 153 53 86;
+    --destructive: 239 68 68;
+    --destructive-foreground: 255 255 255;
+    --ring: 212 83 126;
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-neutral-100;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-neutral-50 text-neutral-900 font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1, h2, h3 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-brand-400 text-white hover:bg-brand-600 rounded-md px-4 py-2 font-sans font-medium text-sm transition-colors;
+  }
+
+  .btn-secondary {
+    @apply bg-brand-50 text-brand-600 hover:bg-brand-100 rounded-md px-4 py-2 font-sans font-medium text-sm transition-colors;
+  }
+
+  .btn-outline {
+    @apply border border-brand-400 text-brand-400 hover:bg-brand-50 rounded-md px-4 py-2 font-sans font-medium text-sm transition-colors;
+  }
+
+  .card {
+    @apply bg-white rounded-lg shadow-sm border border-neutral-100;
+  }
+
+  .card-highlight {
+    @apply bg-brand-50 rounded-lg border border-brand-100;
+  }
+
+  .badge-upcoming {
+    @apply bg-amber-50 text-gold-600 text-xs font-medium px-2 py-0.5 rounded-full;
+  }
+
+  .badge-confirmed {
+    @apply bg-teal-50 text-teal-600 text-xs font-medium px-2 py-0.5 rounded-full;
+  }
+
+  .badge-completed {
+    @apply bg-teal-50 text-teal-600 text-xs font-medium px-2 py-0.5 rounded-full;
+  }
+
+  .badge-cancelled {
+    @apply bg-red-50 text-red-600 text-xs font-medium px-2 py-0.5 rounded-full;
+  }
+
+  .badge-no-show {
+    @apply bg-neutral-100 text-neutral-600 text-xs font-medium px-2 py-0.5 rounded-full;
+  }
+
+  .input {
+    @apply w-full border border-neutral-100 rounded-md px-3 py-2 text-sm text-neutral-900 bg-white
+           focus:outline-none focus:ring-2 focus:ring-brand-400 focus:border-transparent
+           placeholder:text-neutral-400 transition-shadow;
+  }
+
+  .label {
+    @apply text-xs font-medium text-neutral-600 uppercase tracking-wide;
+  }
+
+  .category-chip {
+    @apply border border-neutral-100 text-neutral-600 bg-white rounded-full px-4 py-1.5 text-sm cursor-pointer transition-colors hover:bg-brand-50;
+  }
+
+  .category-chip-active {
+    @apply bg-brand-400 text-white border-brand-400 rounded-full px-4 py-1.5 text-sm cursor-pointer;
+  }
+}
