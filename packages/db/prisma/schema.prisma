@@ -255,6 +255,7 @@ model Order {
   payment_method   PaymentMethod
   delivery_address String
   promotion_id     String?
+  stripe_payment_intent_id String? @db.VarChar(255)
   tracking_number  String?       @db.VarChar(100)
   created_at       DateTime      @default(now())
   updated_at       DateTime      @updatedAt

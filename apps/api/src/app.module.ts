@@ -6,6 +6,9 @@ import { ServicesModule } from './modules/services/services.module';
 import { StylistsModule } from './modules/stylists/stylists.module';
 import { AppointmentsModule } from './modules/appointments/appointments.module';
 import { ProductsModule } from './modules/products/products.module';
+import { PromotionsModule } from './modules/promotions/promotions.module';
+import { OrdersModule } from './modules/orders/orders.module';
+import { WebhooksModule } from './modules/webhooks/webhooks.module';
 import { PrismaModule } from './common/prisma.module';
 
 @Module({
@@ -18,6 +21,9 @@ import { PrismaModule } from './common/prisma.module';
     StylistsModule,
     AppointmentsModule,
     ProductsModule,
+    PromotionsModule,
+    OrdersModule,
+    WebhooksModule,
   ],
 })
 export class AppModule {}

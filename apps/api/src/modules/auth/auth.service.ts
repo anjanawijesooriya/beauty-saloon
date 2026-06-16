@@ -17,8 +17,9 @@ export class AuthService {
     const password_hash = await bcrypt.hash(data.password, 12);
     const referral_code = Math.random().toString(36).substring(2, 10).toUpperCase();
 
+    const { password, ...rest } = data;
     const user = await this.usersService.create({
-      ...data,
+      ...rest,
       password_hash,
       referral_code,
     });
